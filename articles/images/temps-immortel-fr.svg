@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 268" role="img" aria-label="Two patients followed from diagnosis. Patient A survives a waiting period before starting treatment. Patient B dies before treatment could start.">
+ <g font-family="Arial, sans-serif" font-size="17" fill="#4a1212"><text x="0" y="22" font-weight="600">Patient A, compté comme traité</text>
+ <rect y="36" width="250" height="46" fill="#f7bf4f"></rect><rect x="250" y="36" width="400" height="46" fill="#4a1212"></rect><text x="14" y="65">Survie garantie</text><text x="266" y="65" fill="#fff">Sous traitement</text>
+ <text x="0" y="130" font-weight="600">Patient B, compté comme non traité</text><rect y="144" width="150" height="46" fill="#a3a5ae"></rect><text x="164" y="173">Décède avant de pouvoir être traité</text>
+ <path d="M1 206V222M251 206V222M0 214H650" stroke="#4a1212" stroke-width="2" fill="none"></path><text x="0" y="248">Diagnostic</text><text x="200" y="248">Début du traitement</text></g></svg>
